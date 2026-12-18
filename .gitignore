@@ -1,0 +1,15 @@
+# Binaries
+main.exe
+px-to-em
+px-to-em.exe
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binaries / build output
+*.test
+*.out
+bin/
+dist/
